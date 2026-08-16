@@ -3,7 +3,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3000;
 
-const TARGET_URL = "https://example.com/";
+const TARGET_URL = "https://eat-acces-web.onrender.com/website;
 
 app.get("/", (req, res) => {
   res.redirect(302, TARGET_URL);
